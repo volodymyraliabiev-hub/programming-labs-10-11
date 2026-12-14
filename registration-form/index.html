@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Форма реєстрації</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<main class="sheet">
+  <header>
+    <span class="mark" aria-hidden="true">Ф</span>
+    <h1>Реєстрація</h1>
+    <p>Заповніть усі поля. Підказки допоможуть перевірити дані.</p>
+  </header>
+  <form id="registration" novalidate>
+    <div class="field">
+      <label for="name">Ім'я</label>
+      <input id="name" name="name" type="text" autocomplete="given-name" required minlength="2" aria-describedby="name-help name-error">
+      <small id="name-help">Щонайменше 2 символи без пробілів на початку та в кінці.</small>
+      <p class="error" id="name-error" aria-live="polite"></p>
+    </div>
+    <div class="field">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error" placeholder="name@example.com">
+      <p class="error" id="email-error" aria-live="polite"></p>
+    </div>
+    <div class="field">
+      <label for="password">Пароль</label>
+      <input id="password" name="password" type="password" autocomplete="new-password" required minlength="6" aria-describedby="password-help password-error">
+      <small id="password-help">Щонайменше 6 символів.</small>
+      <p class="error" id="password-error" aria-live="polite"></p>
+    </div>
+    <div class="field">
+      <label for="confirmation">Підтвердження пароля</label>
+      <input id="confirmation" name="confirmation" type="password" autocomplete="new-password" required aria-describedby="confirmation-error">
+      <p class="error" id="confirmation-error" aria-live="polite"></p>
+    </div>
+    <div class="field agreement">
+      <label class="check-row" for="terms">
+        <input id="terms" name="terms" type="checkbox" required aria-describedby="terms-help terms-error">
+        <span>Погоджуюся з умовами навчального прикладу</span>
+      </label>
+      <small id="terms-help">Це демонстраційна форма. Дані не надсилаються та не зберігаються.</small>
+      <p class="error" id="terms-error" aria-live="polite"></p>
+    </div>
+    <div class="actions">
+      <button type="submit">Надіслати</button>
+      <button type="button" id="clear" class="secondary">Очистити</button>
+    </div>
+    <p id="result" role="status" aria-live="polite"></p>
+  </form>
+  <footer>Лабораторна робота 15. Перевірка даних форми.</footer>
+</main>
+</body>
+</html>
