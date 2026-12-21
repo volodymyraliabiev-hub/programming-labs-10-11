@@ -1,0 +1,43 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f3efe6;
+  color: #222d22;
+  font: 1rem/1.5 Georgia, serif;
+}
+main {
+  width: min(100% - 2rem, 56rem);
+  margin: 2rem auto;
+}
+header {
+  border-top: 4px solid #596a48;
+  padding-top: 1rem;
+  margin-bottom: 1.25rem;
+}
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.12;
+}
+header p { margin: .5rem 0 0; }
+figure { margin: 0; }
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 55vh;
+  object-fit: contain;
+  background: #e4ded2;
+}
+figcaption {
+  padding: .5rem 0;
+  font-size: .875rem;
+}
+a { color: #134e76; }
+h2 { margin: 1rem 0 .4rem; }
+section p { margin: .4rem 0; max-width: 65ch; }
+footer {
+  margin-top: 1.3rem;
+  border-top: 1px solid #aba295;
+  padding-top: .65rem;
+}
